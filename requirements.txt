@@ -1,0 +1,3 @@
+pandas
+pyranges
+scenicplus  # needed to unpickle scplus_obj.pkl
